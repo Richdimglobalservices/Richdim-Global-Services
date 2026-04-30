@@ -1,0 +1,1 @@
+import Link from 'next/link';export default async function TemplatesPage(){return <main className='p-6'><h1 className='text-xl font-semibold'>Templates</h1><p>No templates yet.</p><button>Sync Templates</button><Link href='/dashboard/settings/whatsapp'>Send Test Message</Link></main>}

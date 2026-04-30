@@ -1,0 +1,1 @@
+import Link from 'next/link';export default async function AutomationPage(){return <main className='p-6'><h1 className='text-xl font-semibold'>Automation</h1><p>No automation rules yet.</p><button>Create Rule</button><Link href='/dashboard/settings/whatsapp'>Send Test Message</Link></main>}

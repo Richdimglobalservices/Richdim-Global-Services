@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function SettingsPage(){return <main className='p-6'><h1 className='text-xl font-semibold'>Settings</h1><ul><li><Link href='/dashboard/settings/whatsapp'>WhatsApp</Link></li><li>Workspace</li><li>Profile</li></ul></main>}

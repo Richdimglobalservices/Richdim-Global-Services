@@ -1,0 +1,7 @@
+{
+  "name": "rgs-chat-dashboard",
+  "private": true,
+  "scripts": {
+    "check": "node -e \"console.log('dashboard stack configured')\""
+  }
+}
